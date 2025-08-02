@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Irish+Grover&family=Nosifer&family=Noto+Serif+JP:wght@200..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+ background: #163cf7;
+background: linear-gradient(8deg, rgba(22, 60, 247, 1) 0%, rgba(217, 24, 82, 1) 100%);
+background-repeat: no-repeat;
+height: 900px;
+background-size: cover;
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px;
+}
+.box{
+    background-color: #FFFFFF;
+    width: 1000px;
+    height: 500px;
+    margin: 0 auto;
+    margin-top: 120px;
+    border-radius: 10px;
+}
+h1{
+    text-align: center;
+    font-family: Roboto;
+font-weight: 500;
+font-size: 24px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+padding: 10px;
+}
+.mini{
+    margin-left: 75px;
+    width: 875px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 80px;
+}
+.vba{
+    width: 400px;
+    height: 50px;  
+    border-radius: 5px;
+    padding: 10px;
+}
+.abv{
+    height: 100px;
+    position: relative;
+    right: -90px;
+    top: 50px;
+    width: 850px;
+}
+a{
+    text-decoration: none;
+}
+.vbs{
+background: linear-gradient(8deg, rgba(22, 60, 247, 1) 0%, rgba(217, 24, 82, 1) 100%);
+width: 150px;
+height: 50px;
+color: #000000;
+position: relative;
+right: -420px;
+top: 100px;
+border-radius: 10px;
+border: none;
+}
+@media (max-width: 1012px) {
+  .box{
+    width: 683px;
+    height: 400px;
+  }
+  .mini{
+    margin-left: 140px;
+    width: 400px;
+    gap: 10px;
+    margin-top: 50px;
+  }
+ .abv {
+    width: 400px;
+    height: 90px;
+    position: relative;
+    right: -50px;
+    top: 40px;
+    border-radius: 10px;
+    margin-left: 100px;
+    margin-bottom: 100px;
+  }
+  .vba{
+    width: 300px;
+    height: 80px;
+  }
+  .vbs{
+    position: relative;
+    right: 230px;
+    top: 130px;
+  }
+}
+@media (max-width: 700px) {
+ .box{
+    width: 550px;
+    height: 450px;
+ }
+ .mini{
+        margin-left: 90px;
+    width: 400px;
+    gap: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+ }
+ .vba{
+    width: 500px;
+    height: 50px;
+    border-radius: 15px;
+ }
+.abv{
+    width: 400px;
+    position: relative;
+    right: 10px;
+}
+.vbs{
+    position: relative;
+    right: -200px;
+    top: 10px;
+}
+}
